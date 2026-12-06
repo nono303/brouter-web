@@ -8,7 +8,7 @@
 
   - ex:
 
-  ![](.github\resources\hiking.jpg) ![](.github\resources\alpine.jpg) 
+  ![](https://raw.githubusercontent.com/nono303/brouter-web/refs/heads/master/.github/resources/hiking.jpg) ![](https://raw.githubusercontent.com/nono303/brouter-web/refs/heads/master/.github/resources/alpine.jpg)
 
 
 # brouter-web
