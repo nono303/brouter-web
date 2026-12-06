@@ -1,4 +1,5 @@
 {
+    "root": true,
     "extends": ["plugin:compat/recommended"],
     "env": {
         "browser": true,
