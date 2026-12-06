@@ -1,3 +1,16 @@
+### nono303's changes
+
+- Release debug version from [HEAD master 2024-10-22](https://github.com/nrenner/brouter-web/commit/d69a38f1b6378344abfce3f025bc325eea38672d)
+
+  - Statically compressed CSS and JS with Brotli _(cf. [Apache httpd serve compressed static assets](https://drupal.stackexchange.com/questions/215639/how-to-modify-htaccess-to-serve-brotli-compressed-static-assets-over-gziped-one))_
+
+- Added an **Alpine Hiking** profile _(personally used for a long time)_
+
+  - ex:
+
+  ![](.github\resources\hiking.jpg) ![](.github\resources\alpine.jpg) 
+
+
 # brouter-web
 
 Web client (by [@nrenner](https://github.com/nrenner) and [contributors](https://github.com/nrenner/brouter-web/graphs/contributors)) for the BRouter routing engine (by [@abrensch](https://github.com/abrensch)).
