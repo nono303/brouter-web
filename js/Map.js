@@ -18,6 +18,7 @@ BR.Map = {
 
         map = new L.Map('map', {
             zoomControl: false, // add it manually so that we can translate it
+            attributionControl: false,
             worldCopyJump: true,
             minZoom: 0,
             maxZoom,
@@ -42,7 +43,8 @@ BR.Map = {
                 ? i18next.t('map.attribution-osm-long')
                 : i18next.t('map.attribution-osm-short');
         var privacyPolicyUrl = BR.conf.privacyPolicyUrl || 'https://brouter.de/privacypolicy.html';
-        map.attributionControl.setPrefix(
+        /*
+		map.attributionControl.setPrefix(
             '&copy; <a target="_blank" href="https://www.openstreetmap.org/copyright">' +
                 osmAttribution +
                 '</a>' +
@@ -55,6 +57,7 @@ BR.Map = {
                 i18next.t('map.privacy') +
                 '</a>'
         );
+        */
 
         $('#credits').on('show.bs.modal', function (event) {
             BR.Map._renderLayerCredits(layersControl._layers);
@@ -143,7 +146,7 @@ BR.Map = {
             );
         }
 
-        L.control.scale().addTo(map);
+        L.control.scale({metric: true, imperial: false}).addTo(map);
 
         new BR.Layers().init(map, layersControl, baseLayers, overlays);
 
