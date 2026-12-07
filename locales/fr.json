@@ -213,7 +213,11 @@
       "vm-forum-liegerad-schnell": "Vélo couché (rapide)",
       "vm-forum-velomobil-schnell": "Vélomobile (rapide)"
     },
-    "profile-tooltip": "\n(touche {{key}} pour échanger)"
+    "profile-tooltip": "\n(touche {{key}} pour échanger)",
+    "share": "Partager"
+  },
+  "share": {
+    "copy-link": "Copier le lien"
   },
   "searchfav": {
     "addfavorite": "Ajouter comme favori",
