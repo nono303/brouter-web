@@ -1,6 +1,6 @@
 {
     "name": "brouter-web",
-    "version": "0.18.1",
+    "version": "303.18.2-dev",
     "description": "Web client for BRouter",
     "private": true,
     "main": "js/index.js",
