@@ -10,7 +10,7 @@ BR.Map = {
 
         BR.keys = BR.keys || {};
 
-        var maxZoom = 19;
+        var maxZoom = 22;
 
         if (BR.Browser.touch) {
             L.Draggable.prototype.options.clickTolerance = 10;
@@ -81,7 +81,7 @@ BR.Map = {
                     BR.keys.digitalGlobe,
                 {
                     minZoom: 1,
-                    maxZoom: 19,
+                    maxZoom: 21,
                     attribution:
                         '&copy; <a href="https://www.digitalglobe.com/platforms/mapsapi">DigitalGlobe</a> (<a href="https://bit.ly/mapsapiview">Terms of Use</a>)',
                 }
@@ -94,13 +94,23 @@ BR.Map = {
         }
         for (i in BR.conf.baseLayers) {
             if (BR.conf.baseLayers.hasOwnProperty(i)) {
-                baseLayers[i] = L.tileLayer(BR.conf.baseLayers[i]);
+                if (typeof BR.conf.baseLayers[i] === 'string') {
+                    baseLayers[i] = L.tileLayer(BR.conf.baseLayers[i]);
+                } else {
+                    baseLayers[i] = L.tileLayer(BR.conf.baseLayers[i].url, BR.conf.baseLayers[i].options || {});
+                }
             }
         }
-
+        if (BR.conf.clearOverlays) {
+            overlays = {};
+        }
         for (i in BR.conf.overlays) {
             if (BR.conf.overlays.hasOwnProperty(i)) {
-                overlays[i] = L.tileLayer(BR.conf.overlays[i]);
+                if (typeof BR.conf.overlays[i] === 'string') {
+                    overlays[i] = L.tileLayer(BR.conf.overlays[i]);
+                } else {
+                    overlays[i] = L.tileLayer(BR.conf.overlays[i].url, BR.conf.overlays[i].options || {});
+                }
             }
         }
 
