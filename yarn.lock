@@ -8278,9 +8278,9 @@ leaflet-providers@1.13.0:
   resolved "https://registry.yarnpkg.com/leaflet-providers/-/leaflet-providers-1.13.0.tgz#10c843a23d5823a65096d40ad53f27029e13434b"
   integrity sha512-f/sN5wdgBbVA2jcCYzScIfYNxKdn2wBJP9bu+5cRX9Xj6g8Bt1G9Sr8WgJAt/ckIFIc3LVVxCBNFpSCfTuUElg==
 
-leaflet-routing@nrenner/leaflet-routing#2ad0176:
+leaflet-routing@mjaschen/leaflet-routing#31e202:
   version "0.1.4-beta.2"
-  resolved "https://codeload.github.com/nrenner/leaflet-routing/tar.gz/2ad0176c72e32246d640759966a6e631fcd84b55"
+  resolved "https://codeload.github.com/mjaschen/leaflet-routing/tar.gz/31e202b4b72bc7c407f07dd961134209297c883d"
 
 leaflet-sidebar-v2@nrenner/leaflet-sidebar-v2#dev:
   version "3.0.2"
@@ -8318,12 +8318,7 @@ leaflet.stravasegments@2.3.2:
     leaflet-easybutton "^2.3.0"
     leaflet-triangle-marker "^1.0.1"
 
-leaflet@1.7.1:
-  version "1.7.1"
-  resolved "https://registry.yarnpkg.com/leaflet/-/leaflet-1.7.1.tgz#10d684916edfe1bf41d688a3b97127c0322a2a19"
-  integrity sha512-/xwPEBidtg69Q3HlqPdU3DnrXQOvQU/CCHA1tcDQVzOwm91YMYaILjNp7L4Eaw5Z4sOYdbBz6koWyibppd8Zqw==
-
-leaflet@^1.0.1, leaflet@^1.3.4, leaflet@^1.5.0, leaflet@^1.6.0:
+leaflet@1.9.4, leaflet@^1.0.1, leaflet@^1.3.4, leaflet@^1.5.0, leaflet@^1.6.0:
   version "1.9.4"
   resolved "https://registry.yarnpkg.com/leaflet/-/leaflet-1.9.4.tgz#23fae724e282fa25745aff82ca4d394748db7d8d"
   integrity sha512-nxS1ynzJOmOlHp+iL3FyWqK89GtNL8U8rvlMOsQdTTssxZwCXh8N2NB3GDQOL+YR3XnWyZAxwQixURb+FA74PA==
