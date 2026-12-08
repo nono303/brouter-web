@@ -31,6 +31,7 @@
   "export": {
     "format": "Format",
     "format_csv": "CSV",
+    "format_fit": "FIT",
     "format_geojson": "GeoJSON",
     "format_gpx": "GPX",
     "format_kml": "KML",
@@ -39,7 +40,8 @@
     "route-from-to": "{{from}} -> {{to}} ({{distance}} km)",
     "route-loop": "{{from}} ({{distance}} km)",
     "title": "Exporter l'itinéraire",
-    "trackname": "Nom"
+    "trackname": "Nom",
+    "turns_enabled": "Instructions d'itinéraire"
   },
   "footer": {
     "ascend": "Dénivelé cumulé",
@@ -63,11 +65,46 @@
     "total-energy": "Énergie totale",
     "travel-time": "Temps de trajet"
   },
+  "help": {
+    "keyboard-shortcuts": "Raccourcis clavier",
+    "shortcut-about": "À propos",
+    "shortcut-add-poi": "Ajouter un POI",
+    "shortcut-allowed-zone": "Définir une zone autorisée",
+    "shortcut-color-coding": "Parcourir les gammes de couleur",
+    "shortcut-delete-route": "Supprimer une route",
+    "shortcut-draw": "Mode dessin",
+    "shortcut-elevation-profile": "Mode profil d'élévation",
+    "shortcut-exit-draw": "Quitter le mode dessin ou fermer la boîte de dialogue",
+    "shortcut-export": "Exporter la route",
+    "shortcut-help-dialog": "Ouvrir l'aide",
+    "shortcut-load-track": "Charger un tracé",
+    "shortcut-load-track-as-route": "Charger un tracé en tant que route",
+    "shortcut-locate": "Centrer sur la position geolocalisée",
+    "shortcut-move-map": "Mode carte",
+    "shortcut-mute-route": "Masuqer la route temporairement (tant que la touche "mute" est appuyée)",
+    "shortcut-nogo": "Définir une zone interdite (Esc pour sortir de ce mode)",
+    "shortcut-nogo-load": "Charger une zone interdite",
+    "shortcut-profile-select": "Select le profiler de routage",
+    "shortcut-reverse": "Inverser la route",
+    "shortcut-search": "Rechercher un endroit",
+    "shortcut-share": "Partager la route",
+    "shortcut-sidebar-switch-tabs": "Parcourir les onglets dans la barre latérale",
+    "shortcut-sidebar-toggle": "Basculer la barre latérale",
+    "shortcut-straight-line-append": "Ajouter une ligne droite (en mode dessin)",
+    "shortcut-straight-line-toggle": "Activer/désactiver la ligne droite (en mode dessin)",
+    "shortcut-strava-layer": "Afficher/masquer le calque Strava",
+    "shortcut-undo": "Supprimer le dernier point de l'itinéraire (annuler)",
+    "shortcut-zoom-map": "Zoom carte",
+    "title": "Aide"
+  },
   "keyboard": {
     "backspace": "Retour chariot",
     "escape": "Échap",
     "generic-shortcut": "{{action}} (touche {{key}})",
     "shift": "Maj"
+  },
+  "keyboard-shortcuts": {
+    "title": "Aide/Raccourcis clavier"
   },
   "layers": {
     "add-base": "Ajouter un fond de carte ",
@@ -80,7 +117,11 @@
     "custom-layer-url-label": "URL ou requête du calque",
     "customize": "Personnaliser les calques",
     "opacity-slider": "Curseur d'opacité",
+    "overpass-inspect-at-openstreetmap": "Voir l'objet sur OpenStreetMap",
     "overpass-loading-indicator": "Exécution de la requête Overpass",
+    "overpass-osm": "OSM",
+    "overpass-table-key": "Clé",
+    "overpass-table-value": "Valeur",
     "remove-selection": "Supprimer la sélection"
   },
   "loadNogos": {
@@ -161,6 +202,7 @@
     "route-quality-cost": "Chiffrage du coût",
     "route-quality-incline": "Chiffrage d'inclinaison",
     "route-quality-shortcut": "{{action}} (touche {{key}} pour basculer)",
+    "route-quality-surface": "Surface/qualité de route",
     "route-tooltip-segment": "Glisser-déplacer pour un nouveau point de passage. Cliquer pour basculer ligne directe.",
     "route-tooltip-waypoint": "Point de passage. Faire glisser pour déplacer ; cliquer pour supprimer.",
     "strava-biking": "Afficher les segments Strava vélo",
@@ -214,10 +256,15 @@
       "vm-forum-velomobil-schnell": "Vélomobile (rapide)"
     },
     "profile-tooltip": "\n(touche {{key}} pour échanger)",
-    "share": "Partager"
+    "share": "Partager",
+    "share-tooltip": "Partager la Route"
   },
-  "share": {
-    "copy-link": "Copier le lien"
+  "qrcode": {
+    "large": "Grand",
+    "medium": "Moyen",
+    "msg-too-long": "Impossible de créer le code QR : la définition de l’itinéraire est trop longue. Supprimer certains points de passage pourrait permettre d’intégrer toutes les données dans le code QR.",
+    "msg-unknown-error": "mpossible de créer le code QR : une erreur inconnue s'est produite. Consultez la console du navigateur pour plus de détails. Il est possible que la définition de l'itinéraire soit trop longue. Supprimer certains points de passage pourrait permettre d'intégrer toutes les données dans le code QR.",
+    "small": "Petit"
   },
   "searchfav": {
     "addfavorite": "Ajouter comme favori",
@@ -227,12 +274,79 @@
     "openfavorites": "ouvre liste favoris",
     "removeall": "Supprimer tous les favoris"
   },
+  "share": {
+    "copy-link": "Copier le lien",
+    "introduction": "Partagez cet itinéraire à l'aide d'un code QR ou en copiant le lien dans le presse-papiers. Le code QR ouvre l'itinéraire dans le navigateur de votre smartphone pour le consulter, le modifier ou l'exporter.",
+    "mastodon-enter-server-name": "Saisissez le nom du serveur Mastodon",
+    "title": "Partager la route Route",
+    "tooltip-email": "Partager par email",
+    "tooltip-facebook": "Partager sur Facebook",
+    "tooltip-mastodon": "Partager sur Mastodon",
+    "tooltip-whatsapp": "Partager sur WhatsApp"
+  },
   "sidebar": {
     "analysis": {
+        "data": {
+            "highway": {
+                "footway": "Footway",
+                "path": "Path",
+                "residential": "Residential",
+                "cycleway": "Cycleway",
+                "track": "Track",
+                "service": "Service",
+                "tertiary": "Tertiary",
+                "secondary": "Secondary",
+                "primary": "Primary",
+                "trunk": "Trunk",
+                "motorway": "Motorway",
+                "motorway_link": "Motorway Link",
+                "primary_link": "Primary Link",
+                "secondary_link": "Secondary Link",
+                "tertiary_link": "Tertiary Link",
+                "trunk_link": "Trunk Link",
+                "living_street": "Living Street",
+                "pedestrian": "Pedestrian",
+                "road": "Road",
+                "bridleway": "Bridleway",
+                "steps": "Steps",
+                "sidewalk": "Sidewalk",
+                "crossing": "Crossing",
+                "unclassified": "Unclassified"
+            },
+            "surface": {
+                "asphalt": "Asphalt",
+                "cobblestone": "Cobblestone",
+                "compacted": "Compacted",
+                "dirt": "Dirt",
+                "fine_gravel": "Fine Gravel",
+                "grass": "Grass",
+                "gravel": "Gravel",
+                "ground": "Ground",
+                "paved": "Paved",
+                "sand": "Sand",
+                "unpaved": "Unpaved",
+                "wood": "Wood",
+                "concrete": "Concrete",
+                "paving_stones": "Paving Stones",
+                "sett": "Sett"
+            },
+            "smoothness": {
+                "excellent": "Excellent",
+                "good": "Good",
+                "intermediate": "Intermediate",
+                "bad": "Bad",
+                "very_bad": "Very Bad",
+                "horrible": "Horrible",
+                "very_horrible": "Very Horrible",
+                "impassable": "Impassable"
+            },
+            "maxspeed": "{{maxspeed}} km/h"
+        },
       "header": {
         "highway": "Grande route",
         "smoothness": "Qualité de roulage",
-        "surface": "Revêtement"
+        "surface": "Revêtement",
+        "maxspeed": "Vitesse maximum"
       },
       "table": {
         "category": "Catégorie",
