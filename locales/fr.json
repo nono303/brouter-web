@@ -81,7 +81,7 @@
     "shortcut-load-track-as-route": "Charger un tracé en tant que route",
     "shortcut-locate": "Centrer sur la position geolocalisée",
     "shortcut-move-map": "Mode carte",
-    "shortcut-mute-route": "Masuqer la route temporairement (tant que la touche "mute" est appuyée)",
+    "shortcut-mute-route": "Masuqer la route temporairement (tant que la touche 'mute' est appuyée)",
     "shortcut-nogo": "Définir une zone interdite (Esc pour sortir de ce mode)",
     "shortcut-nogo-load": "Charger une zone interdite",
     "shortcut-profile-select": "Select le profiler de routage",
@@ -262,8 +262,8 @@
   "qrcode": {
     "large": "Grand",
     "medium": "Moyen",
-    "msg-too-long": "Impossible de créer le code QR : la définition de l’itinéraire est trop longue. Supprimer certains points de passage pourrait permettre d’intégrer toutes les données dans le code QR.",
-    "msg-unknown-error": "mpossible de créer le code QR : une erreur inconnue s'est produite. Consultez la console du navigateur pour plus de détails. Il est possible que la définition de l'itinéraire soit trop longue. Supprimer certains points de passage pourrait permettre d'intégrer toutes les données dans le code QR.",
+    "msg-too-long": "Impossible de créer le code QR : la définition de l'itinéraire est trop longue. Supprimer certains points de passage pourrait permettre d'intégrer toutes les données dans le code QR.",
+    "msg-unknown-error": "Impossible de créer le code QR : une erreur inconnue s'est produite. Consultez la console du navigateur pour plus de détails. Il est possible que la définition de l'itinéraire soit trop longue. Supprimer certains points de passage pourrait permettre d'intégrer toutes les données dans le code QR.",
     "small": "Petit"
   },
   "searchfav": {
